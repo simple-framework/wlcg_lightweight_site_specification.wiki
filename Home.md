@@ -1,5 +1,11 @@
-Welcome to the WLCG Lightweight Site Specification Wiki!
-#Lightweight Site Components
+Welcome to the SIMPLE Grid Specification Wiki!
+
+# SIMPLE Grid
+
+The SIMPLE Grid project is a solution for installation, management and provisioning of lightweight elements on the Worldwide LHC Computing Grid.
+ 
+# SIMPLE GRID Components
+
 ## Site Level Configuration File
 The Site Level Configuration File is a YAML file where the site admin describes all information related to the infrastructure and provisioning of the site. The information contained in the Site Level Configuration File can be broken down into the following sections:
 1. Site Infrastructure:
